@@ -1,7 +1,5 @@
 #summary Frequently asked questions.
 
-## FAQ
-
 ## What is Phobos? 
 
 Phobos is a Smalltalk framework that provides binding between XULRunner and Pharo Smalltalk. 
